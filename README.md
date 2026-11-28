@@ -1,5 +1,5 @@
 # Sayanth K V
-### Full-Stack MERN Developer | Building Scalable Web Applications
+
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=Full-Stack+MERN+Developer;Building+Scalable+Web+Applications;REST+API+%7C+RBAC+%7C+MongoDB;Exploring+AI-Powered+Developer+Tools" alt="Typing SVG" />
