@@ -129,7 +129,7 @@ A two-sided recruitment platform connecting students and recruiters through dedi
 | **AI Streaming & Resume Extraction** | LLM streaming architecture and schema-validated resume extraction pipeline. | Node.js, TypeScript, Zod, MongoDB |
 | **Fragranzia** | Full-stack fragrance e-commerce platform with cart, wishlist, inventory, and order management. | MERN, Cloudinary, OAuth |
 | **Parkora** | Smart parking reservation platform with transaction-based double-booking prevention. | MERN, Mongoose Transactions |
-| **OWASP NodeGoat Lab** | Hands-on security testing and remediation covering OWASP Top 10 vulnerabilities. | Node.js, Express, MongoDB, Burp Suite |
+
 
 ---
 
