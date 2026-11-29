@@ -125,7 +125,7 @@ A two-sided recruitment platform connecting students and recruiters through dedi
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Portfolio-latest** | Interactive developer portfolio featuring custom WebGL graphics and exploration modes. | React, TypeScript, WebGL, Tailwind |
+| **Portfolio** | Interactive developer portfolio featuring custom WebGL graphics and exploration modes. | React, TypeScript, WebGL, Tailwind |
 | **AI Streaming & Resume Extraction** | LLM streaming architecture and schema-validated resume extraction pipeline. | Node.js, TypeScript, Zod, MongoDB |
 | **Fragranzia** | Full-stack fragrance e-commerce platform with cart, wishlist, inventory, and order management. | MERN, Cloudinary, OAuth |
 | **Parkora** | Smart parking reservation platform with transaction-based double-booking prevention. | MERN, Mongoose Transactions |
