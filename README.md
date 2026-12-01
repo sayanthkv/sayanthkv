@@ -6,6 +6,9 @@
 </p>
 
 <p align="center">
+  <a href="https://portfolio-sayanth.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-10B981?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://github.com/sayanthkv">
     <img src="https://img.shields.io/badge/GitHub-sayanthkv-111827?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -34,6 +37,8 @@ My primary focus is on:
 - Writing maintainable code with practical attention to architecture and security.
 
 Currently exploring **TypeScript fundamentals** and **Web Application Security**.
+
+🌐 **Portfolio:** [portfolio-sayanth.vercel.app](https://portfolio-sayanth.vercel.app/)
 
 ---
 
@@ -77,6 +82,7 @@ Currently exploring **TypeScript fundamentals** and **Web Application Security**
 A collaborative full-stack LMS developed to centralize academic workflows, batch management, and intern evaluations at Softroniics.
 
 **Key Engineering Highlights**
+
 - Multi-role architecture for Super Admins, Staff/Mentors, and Interns.
 - Role-based authentication and protected routes.
 - Admin dashboards with KPI analytics and batch metrics.
@@ -94,6 +100,7 @@ A collaborative full-stack LMS developed to centralize academic workflows, batch
 An AI-assisted developer platform that analyzes GitHub repositories, maps project architecture, and enables developers to understand unfamiliar codebases through natural-language queries.
 
 **Key Engineering Highlights**
+
 - Automated GitHub repository ingestion.
 - Repository structure and source-file analysis.
 - Architecture and dependency visualization.
@@ -110,6 +117,7 @@ An AI-assisted developer platform that analyzes GitHub repositories, maps projec
 A two-sided recruitment platform connecting students and recruiters through dedicated dashboards and streamlined application workflows.
 
 **Key Engineering Highlights**
+
 - Separate student and recruiter experiences.
 - JWT authentication and Google OAuth 2.0.
 - Role-based access control.
@@ -125,11 +133,11 @@ A two-sided recruitment platform connecting students and recruiters through dedi
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Portfolio** | Interactive developer portfolio featuring custom WebGL graphics and exploration modes. | React, TypeScript, WebGL, Tailwind |
+| **Interactive Portfolio** | Interactive developer portfolio featuring custom WebGL graphics and exploration modes. | React 19, TypeScript, WebGL, Tailwind |
 | **AI Streaming & Resume Extraction** | LLM streaming architecture and schema-validated resume extraction pipeline. | Node.js, TypeScript, Zod, MongoDB |
 | **Fragranzia** | Full-stack fragrance e-commerce platform with cart, wishlist, inventory, and order management. | MERN, Cloudinary, OAuth |
 | **Parkora** | Smart parking reservation platform with transaction-based double-booking prevention. | MERN, Mongoose Transactions |
-
+| **OWASP NodeGoat Security Lab** | Hands-on security testing and remediation covering common web application vulnerabilities. | Node.js, Express.js, MongoDB, Burp Suite |
 
 ---
 
@@ -148,10 +156,10 @@ A two-sided recruitment platform connecting students and recruiters through dedi
 
 ## Currently Exploring
 
-- TypeScript: Type safety, interfaces, generics, and practical application development.
-- Application Security: OWASP Top 10, secure API design, and vulnerability remediation.
-- AI Engineering: LLM integration, streaming, structured outputs, and tool-calling workflows.
-- Backend Engineering: Scalable architecture, database optimization, and reliable API design.
+- **TypeScript:** Type safety, interfaces, generics, and practical application development.
+- **Application Security:** OWASP Top 10, secure API design, and vulnerability remediation.
+- **AI Engineering:** LLM integration, streaming, structured outputs, and tool-calling workflows.
+- **Backend Engineering:** Scalable architecture, database optimization, and reliable API design.
 
 ---
 
@@ -160,14 +168,17 @@ A two-sided recruitment platform connecting students and recruiters through dedi
 I'm interested in connecting with developers, collaborating on meaningful projects, and exploring opportunities in full-stack development.
 
 <p align="center">
+  <a href="https://portfolio-sayanth.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-10B981?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://github.com/sayanthkv">
-    <img src="https://img.shields.io/badge/GitHub-Explore_My_Work-111827?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-111827?style=for-the-badge&logo=github" />
   </a>
   <a href="https://www.linkedin.com/in/sayanth-thedeveloper">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="mailto:sayanthsajeev721@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get_in_Touch-10B981?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-10B981?style=for-the-badge&logo=gmail" />
   </a>
 </p>
 
