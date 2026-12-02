@@ -140,16 +140,19 @@ A two-sided recruitment platform connecting students and recruiters through dedi
 
 ---
 
+
+
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sayanthkv&show_icons=true&theme=transparent&hide_border=true&title_color=10B981&icon_color=10B981&text_color=94A3B8&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayanthkv&layout=compact&theme=transparent&hide_border=true&title_color=10B981&text_color=94A3B8" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=sayanthkv&show_icons=true&theme=transparent&hide_border=true&title_color=10B981&icon_color=10B981&text_color=94A3B8&rank_icon=github" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sayanthkv&layout=compact&theme=transparent&hide_border=true&title_color=10B981&text_color=94A3B8" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sayanthkv&theme=transparent&hide_border=true&ring=10B981&fire=10B981&currStreakLabel=10B981" />
 </p>
+
 
 ---
 
